@@ -1,9 +1,50 @@
 [
   {
-    "title": "Neon Angry Lion Transparent PNG Render v3",
-    "category": "Overlay Element",
-    "size": "3.1 MB",
+    "title": "Brazilian Phonk Beat (Aggressive)",
+    "category": "Trending Music",
+    "size": "3.5 MB",
+    "is4k": false,
+    "type": "audio",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+  },
+  {
+    "title": "Neon Cyberpunk Car 8K",
+    "category": "Background Image",
+    "size": "12 MB",
     "is4k": true,
-    "url": "https://url.com/lion_png"
+    "type": "image",
+    "url": "https://images.pexels.com/photos/3735169/pexels-photo-3735169.jpeg"
+  },
+  {
+    "title": "Turkish Drill Bass Boosted",
+    "category": "Global Music",
+    "size": "4.2 MB",
+    "is4k": false,
+    "type": "audio",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+  },
+  {
+    "title": "Anime Green Screen Pack",
+    "category": "Green Screen",
+    "size": "45 MB",
+    "is4k": true,
+    "type": "video",
+    "url": "https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4"
+  },
+  {
+    "title": "Swoosh / Whoosh Transition",
+    "category": "Sound Effect",
+    "size": "150 KB",
+    "is4k": false,
+    "type": "audio",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+  },
+  {
+    "title": "Matte Black & Neon Abstract 8K",
+    "category": "DP & Wallpaper",
+    "size": "8 MB",
+    "is4k": true,
+    "type": "image",
+    "url": "https://images.pexels.com/photos/2881232/pexels-photo-2881232.jpeg"
   }
 ]
